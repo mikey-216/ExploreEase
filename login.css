@@ -1,0 +1,231 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    background-color: #f8f9fa; /* Very light grey */
+    color: #343a40; /* Dark grey for general text */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    line-height: 1.6;
+}
+
+.search-bar-container {
+    width: 100%;
+    max-width: 700px; /* Slightly narrower search bar */
+    margin-bottom: 40px; /* More space below search bar */
+    display: flex;
+    justify-content: center;
+    padding: 0 15px; /* Padding for smaller screens */
+}
+
+.search-bar-container input {
+    width: 100%;
+    padding: 16px 25px;
+    border: 1px solid #e0e0e0; /* Light border */
+    border-radius: 35px; /* More rounded */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08); /* Softer, wider shadow */
+    font-size: 1.15em;
+    outline: none;
+    background-color: #ffffff;
+    text-align: center;
+    color: #495057; /* Darker text in input */
+    transition: all 0.3s ease;
+}
+
+.search-bar-container input::placeholder {
+    color: #adb5bd; /* Lighter placeholder text */
+}
+
+.search-bar-container input:focus {
+    border-color: #a2d2ff; /* Light blue border on focus */
+    box-shadow: 0 5px 20px rgba(0, 123, 255, 0.15); /* Blueish shadow on focus */
+}
+
+.states-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px; /* Increased gap between cards */
+    width: 100%;
+    max-width: 1300px; /* Wider grid */
+    padding: 0 15px; /* Horizontal padding for the grid */
+}
+
+.state-card {
+    background-color: #ffffff;
+    border-radius: 18px; /* More rounded corners for cards */
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1); /* Pronounced, softer shadow */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    border: 1px solid #f0f0f0; /* Very light border */
+}
+
+.state-card:hover {
+    transform: translateY(-8px); /* More pronounced lift effect */
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.15); /* Stronger shadow on hover */
+}
+
+.state-card img {
+    width: 100%;
+    height: 190px; /* Slightly taller images */
+    object-fit: cover;
+    border-top-left-radius: 18px;
+    border-top-right-radius: 18px;
+}
+
+.state-info {
+    padding: 20px; /* More padding inside cards */
+    color: #495057; /* Darker text */
+    flex-grow: 1; /* Allows info section to grow and fill space */
+    display: flex;
+    flex-direction: column;
+}
+
+.state-info h2 {
+    font-size: 1.5em; /* Slightly larger heading */
+    margin: 0 0 8px 0;
+    color: #212529; /* Even darker heading */
+    font-weight: 600; /* Semi-bold heading */
+}
+
+.state-info .nickname {
+    font-size: 0.95em;
+    color: #6c757d; /* Muted grey for nickname */
+    margin-bottom: 12px; /* More space below nickname */
+}
+
+.state-info .name {
+    font-size: 0.88em;
+    color: #888;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.state-info .name span {
+    font-weight: 600; /* Semi-bold label */
+    margin-right: 6px;
+    color: #555;
+}
+
+.state-info .capital {
+    font-size: 0.88em;
+    color: #888;
+    margin-top: 0;
+    margin-bottom: 15px; /* Space before categories */
+}
+
+.category-heading {
+    font-weight: 600;
+    color: #343a40;
+    margin-top: 15px; /* Space above each category */
+    margin-bottom: 5px;
+    font-size: 0.95em;
+}
+
+.state-info ul {
+    list-style-type: disc; /* Use disk bullets */
+    margin: 0 0 10px 20px; /* Adjust margin for lists */
+    padding: 0;
+    font-size: 0.9em;
+    color: #555;
+}
+
+.state-info ul li {
+    margin-bottom: 3px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .states-grid {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Smaller min-width for tablets */
+        gap: 20px;
+    }
+    .search-bar-container input {
+        font-size: 1em;
+        padding: 14px 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 15px;
+    }
+    .states-grid {
+        grid-template-columns: 1fr; /* Single column layout for phones */
+        gap: 25px;
+    }
+    .state-card img {
+        height: 160px;
+    }
+    .state-info h2 {
+        font-size: 1.3em;
+    }
+    .state-card {
+        margin: 0 auto; /* Center single cards */
+        max-width: 350px; /* Max width for cards on small screens */
+    }
+}
+ 
+/* Footer animation */
+@keyframes fadeInUp {
+  0% { opacity: 0; transform: translateY(20px);}
+  100% { opacity: 1; transform: translateY(0);}
+}
+/* Vertical Footer - fixed on right side */
+.vertical-footer {
+  position: fixed;
+  top: 50%;
+  right: 0;
+  transform: translateY(-50%);
+  background: linear-gradient(to bottom, #e0f7fa, #b2ebf2); /* light gradient */
+  padding: 20px 10px;
+  border-radius: 10px 0 0 10px;
+  box-shadow: -2px 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  z-index: 9999; /* stays on top */
+  animation: slideIn 1s ease-out forwards;
+}
+
+/* Links inside vertical footer */
+.vertical-footer a {
+  text-decoration: none;
+  color: #00796b;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.vertical-footer a:hover {
+  color: #ff9800;
+  transform: translateX(-5px); /* small hover animation */
+}
+
+/* Slide-in animation */
+@keyframes slideIn {
+  0% {
+    right: -100px;
+    opacity: 0;
+  }
+  100% {
+    right: 0;
+    opacity: 1;
+  }
+}
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+ 

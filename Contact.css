@@ -1,0 +1,146 @@
+ /* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+
+body {
+    background-color: #f5f7fa;
+    color: #333;
+}
+
+/* Header */
+.contact-header {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #43cea2 0%, #185a9d 100%);
+    color: #fff;
+    animation: fadeInDown 1s ease-in-out;
+}
+
+.contact-header h1 {
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.contact-header p {
+    font-size: 1.2em;
+}
+
+/* Contact Section */
+.contact-section {
+    padding: 50px 20px;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    max-width: 1200px;
+    margin: auto;
+    gap: 40px;
+}
+
+/* Form */
+.contact-form {
+    background-color: #fff;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 300px;
+    max-width: 500px;
+    animation: fadeInUp 1s ease-in-out;
+}
+
+.contact-form h2 {
+    margin-bottom: 20px;
+    color: #43cea2;
+}
+
+.contact-form label {
+    display: block;
+    margin: 10px 0 5px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    margin-bottom: 15px;
+    font-size: 1em;
+}
+
+.contact-form button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #43cea2;
+    color: #fff;
+    font-size: 1.1em;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.contact-form button:hover {
+    background-color: #2e8b57;
+}
+
+/* Contact Info */
+.contact-info {
+    background-color: #fff;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 300px;
+    max-width: 400px;
+    animation: fadeInUp 1.2s ease-in-out;
+}
+
+.contact-info h2 {
+    margin-bottom: 20px;
+    color: #185a9d;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+.contact-info a {
+    color: #43cea2;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.contact-info a:hover {
+    color: #185a9d;
+}
+
+/* Footer */
+.contact-footer {
+    text-align: center;
+    padding: 30px;
+    background: rgba(255,255,255,0.8);
+    backdrop-filter: blur(10px);
+    color: #333;
+    margin-top: 50px;
+
+}
+
+/* Animations */
+@keyframes fadeInDown {
+    from { opacity: 0; transform: translateY(-50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}

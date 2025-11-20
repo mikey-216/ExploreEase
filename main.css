@@ -1,0 +1,156 @@
+/* ---------- GLOBAL STYLE ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #fffbea; /* soft light-yellow background */
+    color: #333;
+    padding-right: 120px;
+}
+
+/* ---------- HEADER ---------- */
+.site-header {
+    background: linear-gradient(135deg, #fff5c7, #ffffff);
+    padding: 45px 20px;
+    text-align: center;
+    border-bottom: 1px solid #f3e6b4;
+    animation: fadeIn 1.2s ease-in-out;
+}
+
+.site-header h1 {
+    font-size: 32px;
+    color: #7a5a00; /* warm golden brown */
+    font-weight: 700;
+}
+
+.site-header p {
+    font-size: 16px;
+    color: #8c6e1a;
+}
+
+/* ---------- ANIMATION ---------- */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scaleUp {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+
+/* ---------- RIGHT SIDE VERTICAL MENU ---------- */
+.vertical-footer {
+    position: fixed;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    width: 120px;
+    background: #fff4cc; /* NEW soft pastel yellow */
+    padding-top: 80px;
+    border-left: 1px solid #f1da97;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    animation: fadeIn 1s ease;
+}
+
+.vertical-footer a {
+    text-decoration: none;
+    font-size: 14px;
+    color: #7a5a00;
+    font-weight: 600;
+    padding: 8px 12px;
+    background: #ffefb8; /* lighter yellow box */
+    border-radius: 12px;
+    width: 90px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.vertical-footer a:hover {
+    background: #ffe9a3;
+    transform: translateX(-5px);
+}
+
+/* ---------- STATES GRID ---------- */
+.states-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 40px 40px;
+}
+
+/* ---------- STATE CARD ---------- */
+.state-card {
+    background: #ffffff;
+    padding: 14px;
+    border-radius: 16px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+    overflow: hidden;
+    transition: 0.3s ease-in-out;
+    animation: scaleUp 0.6s ease;
+}
+
+.state-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+.state-card img {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+/* ---------- TEXT ---------- */
+.state-info h2 {
+    color: #7a5a00;
+    font-size: 18px;
+    margin-bottom: 6px;
+    transition: 0.3s;
+}
+
+.state-info h2:hover {
+    color: #b88e13;
+}
+
+.nickname {
+    font-size: 12px;
+    background: #fff1bf;
+    color: #7a5a00;
+    padding: 4px 8px;
+    border-radius: 8px;
+    display: inline-block;
+    margin-bottom: 8px;
+}
+
+.name span {
+    font-weight: 600;
+    color: #7a5a00;
+    font-size: 14px;
+}
+
+.category-heading {
+    font-weight: 700;
+    color: #7a5a00;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.state-info ul {
+    margin-left: 14px;
+    color: #5a4d23;
+    margin-top: 4px;
+    margin-bottom: 6px;
+    font-size: 13px;
+}
+
+.state-info ul li {
+    padding: 2px 0;
+}

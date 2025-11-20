@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India Login & Signup</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Animated India Background -->
+    <div class="india-bg">
+        <div class="mountain"></div>
+        <div class="taj"></div>
+        <div class="gate"></div>
+        <div class="lotus"></div>
+
+        <!-- floating particles -->
+        <div class="particle p1"></div>
+        <div class="particle p2"></div>
+        <div class="particle p3"></div>
+    </div>
+
+    <!-- Container -->
+    <div class="container">
+
+        <!-- Login Box -->
+        <div class="card" id="loginBox">
+            <h2>Login</h2>
+            
+            <input type="text" placeholder="Email">
+            <input type="password" placeholder="Password">
+
+            <!-- Updated login button with safe redirect -->
+            <a href="#" id="loginBtn">
+                <button>LOGIN</button>
+            </a>
+        </div>
+
+        <!-- Signup Box -->
+        <div class="card hidden" id="signupBox">
+            <h2>Signup</h2>
+            <input type="text" placeholder="Full Name">
+            <input type="email" placeholder="Email">
+            <input type="password" placeholder="Password">
+            <button>Signup</button>
+            <p>Already have an account? <span class="switch" onclick="showLogin()">Login</span></p>
+        </div>
+
+    </div>
+
+    <!-- JS for redirect -->
+    <script>
+        document.getElementById('loginBtn').addEventListener('click', function(e){
+            e.preventDefault();
+            window.location.href = './home.html';
+        });
+    </script>
+
+</body>
+</html>
